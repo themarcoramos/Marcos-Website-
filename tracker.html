@@ -3,11 +3,11 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>California bill tracker | Marco A. Ramos Jr.</title>
+  <title>California Bill Tracker | Marco A. Ramos Jr.</title>
   <meta name="description" content="A small tracker of California bills on behavioral health, civil liberties, schools and AI, in plain language with notes by Marco A. Ramos Jr.">
   <link rel="canonical" href="https://themarcoramos.com/tracker.html">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="California bill tracker | Marco A. Ramos Jr.">
+  <meta property="og:title" content="California Bill Tracker | Marco A. Ramos Jr.">
   <meta property="og:description" content="A small tracker of California bills on behavioral health, civil liberties, schools and AI, in plain language with notes by Marco A. Ramos Jr.">
   <meta property="og:url" content="https://themarcoramos.com/tracker.html">
   <meta property="og:image" content="https://themarcoramos.com/share.png">
@@ -25,7 +25,7 @@
       <a class="brand" href="index.html">Marco A. Ramos Jr.</a>
       <nav aria-label="Main">
         <a href="portfolio.html">Work</a>
-        <a href="tracker.html" aria-current="page">Bill tracker</a>
+        <a href="tracker.html" aria-current="page">Bill Tracker</a>
         <a href="about.html">About</a>
         <a href="cv.html">CV</a>
         <a href="connect.html">Contact</a>
@@ -33,26 +33,26 @@
     </div>
   </header>
   <main id="main">
-    <div class="wrap head"><h1>California bill tracker</h1>
+    <div class="wrap head"><h1>California Bill Tracker</h1>
       <p class="lede">Bills I follow on behavioral health and civil liberties, and on kids, schools and AI. It stays small on purpose: each bill gets a plain-language summary, its official status and my notes.</p>
       <p class="meta" id="checked"></p></div>
     <div class="wrap">
       <form class="tools" id="tools">
-        <label for="q">Search bills<input id="q" type="search" placeholder="Bill number, author or subject"></label>
-        <label for="topic">Subject<select id="topic"><option value="">All subjects</option><option value="health">Behavioral health and civil liberties</option><option value="youth">Kids, schools and AI</option></select></label>
-        <label for="group">Status<select id="group"><option value="">Any status</option><option value="now">In play now</option><option value="law">Became law</option><option value="dead">Did not become law</option></select></label>
+        <label for="q">Search Bills<input id="q" type="search" placeholder="Bill number, author or subject"></label>
+        <label for="topic">Subject<select id="topic"><option value="">All Subjects</option><option value="health">Behavioral Health and Civil Liberties</option><option value="youth">Kids, Schools and AI</option></select></label>
+        <label for="group">Status<select id="group"><option value="">Any Status</option><option value="now">In Play Now</option><option value="law">Became Law</option><option value="dead">Did Not Become Law</option></select></label>
       </form>
       <p class="meta" id="count" role="status"></p>
       <div id="list"></div>
       <noscript><p>The tracker needs JavaScript. You can also read the <a href="review.pdf">2026 Review (PDF)</a>.</p></noscript>
-      <section class="text" style="margin-top:56px"><h2>How to read this</h2>
+      <section class="text" style="margin-top:56px"><h2>How to Read This</h2>
         <p style="margin-top:.6em">Status comes from the Legislature's official website. Summaries are plain-language readings of the official bill text and digests. Where I list a CAMHPRO position, it comes from the 2026 Mental Health &amp; Civil Liberties Review I wrote as a consultant. Everything else is my own view and not legal advice.</p></section>
     </div>
   </main>
   <footer class="foot">
     <div class="wrap">
       <div>
-        <h2>Let's talk</h2>
+        <h2>Let's Talk</h2>
         <p><a href="connect.html">Email me</a> or <a href="https://calendar.app.google/T254riL6jeAxSgoP9" target="_blank" rel="noopener">schedule a time</a>.</p>
         <p lang="es">También puede escribirme en español.</p>
       </div>
@@ -60,7 +60,7 @@
         <ul>
           <li><a href="index.html">Home</a></li>
           <li><a href="portfolio.html">Work</a></li>
-          <li><a href="tracker.html">Bill tracker</a></li>
+          <li><a href="tracker.html">Bill Tracker</a></li>
           <li><a href="about.html">About</a></li>
           <li><a href="cv.html">CV</a></li>
           <li><a href="connect.html">Contact</a></li>
@@ -70,7 +70,7 @@
   </footer>
   <script src="bills.js"></script>
   <script>
-    const GROUPS = [["now", "In play now: 2027–28 session"], ["law", "Became law"], ["dead", "Did not become law"]];
+    const GROUPS = [["now", "In Play Now: 2027–28 Session"], ["law", "Became Law"], ["dead", "Did Not Become Law"]];
     const $ = (id) => document.getElementById(id);
     const esc = (s) => s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
     const row = (b) => `<article class="billrow">
